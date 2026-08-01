@@ -1,0 +1,35 @@
+---
+title: App Store Apps, Charts and Review Sentiment
+homepage: https://github.com/wookat/app-store-apps-dataset-sample
+category: Software
+description: Mobile-app intelligence dataset of 6,384 chart apps built entirely from Apple's official public APIs (iTunes RSS charts, Search and Lookup) plus Google Play public pages, covering app metadata, chart-rank snapshots (free/paid/top-grossing per genre and country), review-derived sentiment metrics (derived metrics only, no review texts), and a Category Opportunity Index ranking all 25 US App Store categories by high demand x low rating. Free 500-row samples of each table plus the full category ranking are downloadable without login.
+version: 1.0
+keywords: app store, mobile apps, ASO, charts, reviews, sentiment, iOS, Google Play, market research, CSV
+image:
+temporal: 2026-present
+spatial: multi-country (US-centric)
+access_level: public
+copyrights: CC BY-NC 4.0 (sample)
+accrual_periodicity: monthly
+specification:
+data_quality: true
+data_dictionary: https://github.com/wookat/app-store-apps-dataset-sample#files
+language: en
+license: CC BY-NC 4.0
+publisher:
+  - name: DataForge (Zalize)
+    web: https://data.zalize.com
+organization:
+  - name: DataForge (Zalize)
+    web: https://data.zalize.com
+issued_time: 2026.08
+sources:
+  - name: App metadata sample (CSV, 500 apps)
+    access_url: https://raw.githubusercontent.com/wookat/app-store-apps-dataset-sample/main/data/apps_sample_500.csv
+  - name: Category opportunity ranking (CSV, all 25 categories)
+    access_url: https://raw.githubusercontent.com/wookat/app-store-apps-dataset-sample/main/data/category_opportunity.csv
+  - name: Full dataset page
+    access_url: https://data.zalize.com/datasets/app-store-apps-review-sentiment-dataset
+references:
+  - title: Schema and methodology notes
+    reference: https://github.com/wookat/app-store-apps-dataset-sample

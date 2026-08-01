@@ -1,0 +1,35 @@
+---
+title: Shopify DTC Products Catalog with Price History
+homepage: https://github.com/wookat/shopify-products-dataset-sample
+category: Economics
+description: Product catalogs of independent direct-to-consumer Shopify stores collected from public, login-free products.json endpoints, one row per product variant per snapshot with price, compare-at price, availability, vendor, tags, and a 12-way niche classification. Weekly snapshots additionally yield derived price-change and availability-change events. The 2026-08 sample build covers 386 stores / 533,479 SKU rows (full-run scale on record 4,100+ stores / 6.18M SKUs). A free sample with a field-level data dictionary including fill rates is downloadable without login.
+version: 1.0
+keywords: ecommerce, Shopify, DTC, products, prices, price monitoring, catalog, retail, CSV
+image:
+temporal: 2026-present
+spatial: global (predominantly US/USD stores)
+access_level: public
+copyrights: CC BY-NC 4.0 (sample)
+accrual_periodicity: weekly
+specification:
+data_quality: true
+data_dictionary: https://github.com/wookat/shopify-products-dataset-sample/blob/main/DATA-DICTIONARY.md
+language: en
+license: CC BY-NC 4.0
+publisher:
+  - name: DataForge (Zalize)
+    web: https://data.zalize.com
+organization:
+  - name: DataForge (Zalize)
+    web: https://data.zalize.com
+issued_time: 2026.08
+sources:
+  - name: Free catalog sample (CSV, 500 variants)
+    access_url: https://raw.githubusercontent.com/wookat/shopify-products-dataset-sample/main/data/catalog_sample_500.csv
+  - name: Free price-change events sample (CSV)
+    access_url: https://raw.githubusercontent.com/wookat/shopify-products-dataset-sample/main/data/price_changes_sample.csv
+  - name: Full dataset page
+    access_url: https://data.zalize.com/datasets/shopify-products-price-history-dataset
+references:
+  - title: Data dictionary with per-field fill rates
+    reference: https://github.com/wookat/shopify-products-dataset-sample/blob/main/DATA-DICTIONARY.md

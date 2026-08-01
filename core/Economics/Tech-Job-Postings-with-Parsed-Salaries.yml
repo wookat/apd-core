@@ -1,0 +1,35 @@
+---
+title: Tech Job Postings with Parsed Salaries
+homepage: https://github.com/wookat/tech-job-postings-dataset-sample
+category: Economics
+description: Live tech job postings collected directly from public ATS endpoints (Greenhouse, Lever, Ashby, Workable, SmartRecruiters), with salary text parsed into structured fields (min/max, ISO currency, period) and a ~110-tag normalized skills taxonomy. The 2026-08 run covers 394,300 active postings from 6,500+ company boards; every row carries the original posting URL and collection timestamp for provenance. A free 500-row CSV/JSON sample with full data dictionary is downloadable without login.
+version: 1.0
+keywords: jobs, job postings, salaries, labor market, hiring, skills, pay transparency, ATS, CSV
+image:
+temporal: 2026-present
+spatial: global (strongest coverage in US, UK, EU)
+access_level: public
+copyrights: CC BY-NC 4.0 (sample)
+accrual_periodicity: monthly
+specification:
+data_quality: true
+data_dictionary: https://github.com/wookat/tech-job-postings-dataset-sample#data-dictionary-23-columns
+language: en
+license: CC BY-NC 4.0
+publisher:
+  - name: DataForge (Zalize)
+    web: https://data.zalize.com
+organization:
+  - name: DataForge (Zalize)
+    web: https://data.zalize.com
+issued_time: 2026.08
+sources:
+  - name: Free 500-row sample (CSV)
+    access_url: https://raw.githubusercontent.com/wookat/tech-job-postings-dataset-sample/main/data/jobs_sample_500.csv
+  - name: Free 500-row sample (JSON)
+    access_url: https://raw.githubusercontent.com/wookat/tech-job-postings-dataset-sample/main/data/jobs_sample_500.json
+  - name: Full dataset page
+    access_url: https://data.zalize.com/datasets/tech-job-postings-salary-dataset
+references:
+  - title: Data dictionary and collection methodology
+    reference: https://github.com/wookat/tech-job-postings-dataset-sample
