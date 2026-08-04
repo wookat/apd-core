@@ -1,0 +1,31 @@
+---
+title: Tech Job Postings with Parsed Salaries (DataForge free samples)
+homepage: https://github.com/wookat/dataforge-pipelines
+category: Economics
+description: Free 500-row samples of structured tech job postings collected from public ATS job boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters), with parsed salary ranges, skills, remote flags and provenance fields. The repository also includes free samples for app-store metrics, clinical trials, government tenders, patents, Steam games, podcasts and more, plus the open-source Apache-2.0 collection pipelines and data dictionaries for each line.
+version: 2026-08
+keywords: jobs, salaries, hiring, labor market, web data, open pipelines
+image:
+temporal: 2026
+spatial: Global
+access_level: public
+copyrights:
+accrual_periodicity: monthly
+specification:
+data_quality: true
+data_dictionary: https://github.com/wookat/dataforge-pipelines/blob/main/datasets/jobs/DATA-DICTIONARY.md
+language: en
+license: Apache License 2.0 (code); free samples with attribution
+publisher:
+  - name: DataForge
+    web: https://data.zalize.com
+organization:
+  - name: DataForge
+    web: https://data.zalize.com
+issued_time: 2026.08
+sources:
+  - name: Public ATS job boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters)
+    access_url: https://github.com/wookat/dataforge-pipelines/tree/main/datasets/jobs
+references:
+  - title:
+    reference:
