@@ -1,0 +1,28 @@
+---
+title: NYC Parking & Camera Ticket Hearing Outcomes (aggregated)
+homepage: https://github.com/wookat/nyc-parking-ticket-data
+category: Transportation
+description: Aggregated statistics on New York City parking and camera
+  violations built from NYC Open Data (26.9M hearing records) - dismissal
+  rates, fine reductions, and ticket volumes by violation type, borough, and
+  year, as CSV/JSON. Aggregated only, no personal information. Also available
+  via a free CORS-enabled JSON/CSV API. Interactive report at
+  https://tickets.zalize.com/data
+version: 2025.1
+keywords: nyc,parking,parking tickets,camera violations,hearings,open data
+image:
+temporal: 2016-2025
+spatial: New York City, United States
+access_level: public
+copyrights:
+accrual_periodicity:
+specification:
+data_quality: true
+data_dictionary:
+language: en
+license: Free with attribution (underlying NYC Open Data is public domain)
+publisher: NYC Ticket Odds
+organization:
+issued_time: 2026-08-04
+sources: []
+---
