@@ -1,0 +1,31 @@
+---
+title: Global LEI Company Registry (GLEIF Golden Copy, Analysis-Ready)
+homepage: https://data.zalize.com/datasets/global-lei-company-registry-dataset
+category: Finance
+description: The complete GLEIF Legal Entity Identifier golden copy repackaged as analysis-ready tables — 3.4M legal entities worldwide with names, addresses, registration status, entity relationships (parent/child ownership) and reporting exceptions. Direct download (CSV/JSONL/Parquet) with data dictionary; mirrored on Hugging Face and Kaggle.
+version:
+keywords: LEI, GLEIF, legal entities, company registry, ownership, KYC
+image:
+temporal: Latest GLEIF golden copy snapshot
+spatial: Global
+access_level: public
+copyrights:
+accrual_periodicity: monthly
+specification:
+data_quality: true
+data_dictionary: https://data.zalize.com/datasets/global-lei-company-registry-dataset
+language: en
+license: CC BY-NC 4.0 (curated layer); upstream CC0
+publisher:
+  - name: DataForge (Zalize Data)
+    web: https://data.zalize.com
+organization:
+  - name: GLEIF (upstream)
+    web: https://www.gleif.org
+issued_time: 2026.08
+sources:
+  - name: GLEIF golden copy files
+    access_url: https://dl.zalize.com/open-data
+references:
+  - title: Hugging Face mirror
+    reference: https://huggingface.co/datasets/zalizedata/global-lei-company-registry-dataset

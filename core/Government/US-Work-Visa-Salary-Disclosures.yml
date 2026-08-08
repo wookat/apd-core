@@ -1,0 +1,31 @@
+---
+title: US Work Visa & Salary Disclosures (H-1B, PERM, LCA)
+homepage: https://data.zalize.com/datasets/us-work-visa-salary-dataset
+category: Government
+description: 14.5M salary disclosure records from official US Department of Labor and USCIS visa filings (H-1B LCAs, PERM) spanning FY2008 to the latest fiscal year — employer, job title, wage, worksite and case status, normalized into analysis-ready tables with employer profiles and wage benchmarks. Direct download (CSV/JSONL/Parquet) with data dictionary; mirrored on Hugging Face and Kaggle.
+version:
+keywords: H-1B, PERM, LCA, visa, salaries, immigration, Department of Labor
+image:
+temporal: FY2008 - present
+spatial: United States
+access_level: public
+copyrights: Upstream data is US federal government work (public domain, 17 U.S.C. §105)
+accrual_periodicity: quarterly
+specification:
+data_quality: true
+data_dictionary: https://data.zalize.com/datasets/us-work-visa-salary-dataset
+language: en
+license: CC BY-NC 4.0 (curated layer); upstream public domain
+publisher:
+  - name: DataForge (Zalize Data)
+    web: https://data.zalize.com
+organization:
+  - name: US DOL OFLC / USCIS (upstream)
+    web: https://www.dol.gov/agencies/eta/foreign-labor/performance
+issued_time: 2026.08
+sources:
+  - name: US DOL OFLC disclosure files + USCIS H-1B employer data
+    access_url: https://dl.zalize.com/open-data
+references:
+  - title: Hugging Face mirror
+    reference: https://huggingface.co/datasets/zalizedata/us-work-visa-salary-dataset

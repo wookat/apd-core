@@ -1,0 +1,31 @@
+---
+title: Global Aid Activities (IATI, Analysis-Ready)
+homepage: https://data.zalize.com/datasets/global-aid-activities-iati-dataset
+category: Government
+description: 917K aid activities and 11.5M transactions (36M+ rows total) from the official IATI Bulk Data Service, normalized into flat analysis-ready tables — activities, transactions, budgets, participating organizations and sector codes — restricted fail-closed to open-licensed publishers with a per-publisher license registry table. Direct download (CSV/JSONL/Parquet) with data dictionary; mirrored on Hugging Face and Kaggle.
+version:
+keywords: IATI, foreign aid, development finance, transparency, NGO, humanitarian
+image:
+temporal: Full IATI registry history
+spatial: Global
+access_level: public
+copyrights:
+accrual_periodicity: quarterly
+specification:
+data_quality: true
+data_dictionary: https://data.zalize.com/datasets/global-aid-activities-iati-dataset
+language: en
+license: CC BY-NC 4.0 (curated layer)
+publisher:
+  - name: DataForge (Zalize Data)
+    web: https://data.zalize.com
+organization:
+  - name: IATI (upstream)
+    web: https://iatistandard.org
+issued_time: 2026.08
+sources:
+  - name: IATI registry datastore
+    access_url: https://dl.zalize.com/open-data
+references:
+  - title: Hugging Face mirror
+    reference: https://huggingface.co/datasets/zalizedata/global-aid-activities-iati-dataset

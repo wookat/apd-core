@@ -1,0 +1,31 @@
+---
+title: Tech Job Postings with Parsed Salaries
+homepage: https://data.zalize.com/datasets/tech-job-postings-salary-dataset
+category: Economics
+description: 394,300+ active tech job postings collected directly from public ATS endpoints (Greenhouse, Lever, Ashby, Workable, SmartRecruiters) across 6,500+ company boards, refreshed monthly. Salary text is parsed into structured min/max/currency fields with a normalized skills taxonomy. Direct download (CSV/JSONL/Parquet) with data dictionary and QA report; also mirrored on Hugging Face and Kaggle.
+version:
+keywords: job postings, salaries, labor market, skills, hiring, ATS
+image:
+temporal: 2026 onwards, monthly snapshots
+spatial: Global (US-heavy)
+access_level: public
+copyrights:
+accrual_periodicity: monthly
+specification:
+data_quality: true
+data_dictionary: https://data.zalize.com/datasets/tech-job-postings-salary-dataset
+language: en
+license: CC BY-NC 4.0 (curated layer)
+publisher:
+  - name: DataForge (Zalize Data)
+    web: https://data.zalize.com
+organization:
+  - name: DataForge
+    web: https://data.zalize.com
+issued_time: 2026.08
+sources:
+  - name: Public ATS endpoints (Greenhouse, Lever, Ashby, Workable, SmartRecruiters)
+    access_url: https://dl.zalize.com/open-data
+references:
+  - title: Hugging Face mirror
+    reference: https://huggingface.co/datasets/zalizedata/tech-job-postings-salary-dataset

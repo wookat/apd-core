@@ -1,0 +1,31 @@
+---
+title: US Federal Awards (USAspending, Lifecycle-Aggregated)
+homepage: https://data.zalize.com/datasets/us-federal-awards-usaspending-dataset
+category: Government
+description: Federal contract, grant and assistance awards from official USAspending.gov archives (FY2008-present), aggregated to award lifecycle as analysis-ready tables — recipients, awarding agencies, amounts and award metadata. Direct download (CSV/JSONL/Parquet) with data dictionary; mirrored on Hugging Face and Kaggle.
+version:
+keywords: federal spending, contracts, grants, USAspending, procurement, government
+image:
+temporal: FY2008 - present
+spatial: United States
+access_level: public
+copyrights: Upstream data is US federal government work (public domain, 17 U.S.C. §105)
+accrual_periodicity: quarterly
+specification:
+data_quality: true
+data_dictionary: https://data.zalize.com/datasets/us-federal-awards-usaspending-dataset
+language: en
+license: CC BY-NC 4.0 (curated layer); upstream public domain
+publisher:
+  - name: DataForge (Zalize Data)
+    web: https://data.zalize.com
+organization:
+  - name: USAspending.gov (upstream)
+    web: https://www.usaspending.gov
+issued_time: 2026.08
+sources:
+  - name: USAspending.gov bulk downloads
+    access_url: https://dl.zalize.com/open-data
+references:
+  - title: Hugging Face mirror
+    reference: https://huggingface.co/datasets/zalizedata/us-federal-awards-usaspending-dataset
